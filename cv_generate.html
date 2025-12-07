@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <title>CV Generator</title>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">  
+
+            <div class="col-lg-12 text-center bg-success text-white" style="height: 100px;">   
+                <h6 style="font-size: 24px; padding-top: 1.5rem;">Моят опит</h6>
+            </div>
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+
+            </div>
+
+            <div class="card mb-3" style="max-width: 800px; margin-top:-30px">
+
+                <div class="card-header bg-white">
+                    <h5>Лична информация</h5>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+
+                        <div class="col-lg-12">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Име <span class="text-danger"></span></label>
+                                <input name="name" type="text" class="form-control" id="name" required>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Телефон <span class="text-danger"></span></label>
+                                <input name="phone" type="text" class="form-control" id="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email <span class="text-danger"></span></label>
+                                <input name="email" type="email" class="form-control" id="email" required>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-12">
+                            <div class="mb-3">
+                                <label for="address" class="form-label">Адрес <span class="text-danger"></span></label>
+                                <input name="address" type="text" class="form-control" id="address" required>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+
+
+            <div class="col-lg-3" style="background-color: #F8F9FA;">
+                
+            </div>
+            
+
+            <div class="col-lg-3" style="background-color: #F8F9FA;">
+
+            </div>
+
+
+            <div class="card mb-3" style="max-width: 800px;">
+
+                <div class="card-header bg-white">
+                    <h5>Резюме</h5>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+
+                        <div class="col-lg-12">
+                            <div class="mb-3">
+                                <label for="description" class="form-label">Описание <span class="text-danger"></span></label>
+                                <input name="description" type="text" class="form-control" id="reziumeDescription" style="height: 280px;" required>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+            
+            <div class="col-lg-3" style="background-color: #F8F9FA;">
+
+            </div>
+
+
+
+            <div class="card" style="max-width: 800px;">
+
+                <div class="card-header bg-white">
+                    <h5>Трудов стаж</h5>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+
+                        <div class="col-lg-12">
+                            <div class="mb-3">
+
+                                <h6 class="form-label">
+                                    Месторабота 1 <span class="text-danger"></span>
+                                </h6>
+
+                        <label for="dlujnost1" class="form-label">Длъжност</label>
+
+                        <div class="row">
+                            <div class="col-lg-11">
+                                <input name="dlujnost" type="text" class="form-control" id="dlujnost1" required>
+                            </div>
+
+                            <div class="col-lg-1">
+                                <button type="button" class="btn btn-danger" style="width: 54; height:57;">
+                                    <i class="bi bi-trash3"></i>
+                                </button>
+                            </div>
+                        </div>
+                            
+                    </div>
+                    </div>
+                
+                        <div class="col-lg-6">
+                            <div class="mb-3">
+                                <label for="mestorabota" class="form-label">Месторабота <span class="text-danger"></span></label>
+                                <input name="mestorabota" type="text" class="form-control" id="mestorabota" required>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="mb-3">
+                                <label for="city" class="form-label">Град <span class="text-danger"></span></label>
+                                <input name="city" type="text" class="form-control" id="city" required>
+                            </div>
+                        </div>
+
+                         <div class="col-lg-6">
+                            <div class="mb-3">
+                                <label for="fromDate" class="form-label">От <span class="text-danger"></span></label>
+                                <input name="fromDate" type="date" class="form-control" id="fromDate" required>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="mb-3">
+                                <label for="toDate" class="form-label">До <span class="text-danger"></span></label>
+                                <input name="toDate" type="date" class="form-control" id="toDate" required>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+
+                                <div class="col-12">
+                                    <div class="mb-3">
+                                        <label for="description1" class="form-label">Описание <span class="text-danger"></span></label>
+                                        <input name="description1" type="text" class="form-control" id="description1" style="height: 100px;" required>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6">
+                            </div>
+
+                            <div class="col-6">
+                                <button type="button" class="btn btn-success" style="width: 54; height:57; margin-left: -1rem;">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+
+
+            <div class="card mt-3" style="max-width: 800px;">
+
+                <div class="card-header bg-white">
+                    <h5>Образование</h5>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+
+                        <div class="col-12">
+                            <div class="mb-3">
+
+                                <h6 class="form-label">
+                                    Образователна институция 1 <span class="text-danger"></span>
+                                </h6>
+
+                        <label for="dlujnost1" class="form-label">Академична степен</label>
+
+                        <div class="row">
+                            <div class="col-11">
+                                <input name="stepen" type="text" class="form-control" id="stepen1" required>
+                            </div>
+
+                            <div class="col-1">
+                                <button type="button" class="btn btn-danger" style="width: 54; height:57;">
+                                    <i class="bi bi-trash3"></i>
+                                </button>
+                            </div>
+                        </div>
+                            
+                        </div>
+                    </div>
+                
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="instituciq" class="form-label">Институция <span class="text-danger"></span></label>
+                                <input name="instituciq" type="text" class="form-control" id="instituciq" required>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="cityVillage" class="form-label">Град/село <span class="text-danger"></span></label>
+                                <input name="cityVillage" type="text" class="form-control" id="cityVillage" required>
+                            </div>
+                        </div>
+
+                         <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="fromDate1" class="form-label">От <span class="text-danger"></span></label>
+                                <input name="fromDate1" type="date" class="form-control" id="fromDate1" required>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="toDate1" class="form-label">До <span class="text-danger"></span></label>
+                                <input name="toDate1" type="date" class="form-control" id="toDate1" required>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+
+                                <div class="col-12">
+                                    <div class="mb-3">
+                                        <label for="description2" class="form-label">Описание <span class="text-danger"></span></label>
+                                        <input name="description2" type="text" class="form-control" id="description2" style="height: 100px;" required>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6">
+                            </div>
+
+                            <div class="col-6">
+                                <button type="button" class="btn btn-success" style="width: 54; height:57; margin-left: -1rem;">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+
+
+            <div class="card mt-3" style="max-width: 800px;">
+
+                <div class="card-header bg-white">
+                    <h5>Интереси</h5>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="mb-3">
+
+                                <div class="row">
+                                    <div class="col-11">
+                                        <input name="dlujnost" type="text" class="form-control" id="interesi" required>
+                                    </div>
+
+                                    <div class="col-1">
+                                        <button type="button" class="btn btn-danger" style="width: 54; height:57;">
+                                            <i class="bi bi-trash3"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-6">
+                                    
+                                </div>
+
+                                <div class="col-6">
+                                    <button type="button" class="btn btn-success" style="width: 54; height:57; margin-left: -1.5rem;">
+                                        <i class="bi bi-plus-lg"></i>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+            <div class="col-3" style="background-color: #F8F9FA;">
+                
+            </div>
+
+
+
+            <div class="card mt-3" style="max-width: 800px;">
+
+                <div class="card-header bg-white">
+                    <h5>Умения</h5>
+                </div>
+
+                <div class="card-body">
+                    <div class="row">
+
+                    <div class="col-12">
+                        <div class="mb-3">
+
+                            <div class="row">
+
+                                <div class="col-6">
+                                    <input name="dlujnost" type="text" class="form-control" id="umeniq" required>
+                                </div>
+
+                                <div class="col-5">
+                                   <select class="form-select" aria-label="Default select example">
+                                    <option selected>Ниво</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-1">
+                                    <button type="button" class="btn btn-danger" style="width: 54; height:57;">
+                                        <i class="bi bi-trash3"></i>
+                                    </button>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6">
+
+                            </div>
+
+                            <div class="col-6">
+                                <button type="button" class="btn btn-success" style="width: 54; height:57; margin-left: -1.5rem;">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+            <div class="row mt-3">
+                <div class="col-6">           
+
+                </div>
+
+                <div class="col-6">           
+                    <button type="button" id="nextBtn" class="btn btn-outline-success" style="width: 54; height:57; margin-left: -2.5rem;">
+                        Напред
+                    </button>
+                </div>
+            </div>
+
+    <script>
+$(function () {
+
+  $("#nextBtn").on("click", function () {
+
+    let cvData = {};
+
+    // Вземаме всички input / select / textarea с ID
+    $("input[id], select[id], textarea[id]").each(function () {
+      const id = $(this).attr("id");
+      const value = $(this).val();
+
+      cvData[id] = value;
+    });
+
+    // Запис в localStorage
+    localStorage.setItem("cvData", JSON.stringify(cvData));
+
+    // Прехвърляне към новата страница
+    window.location.href = "cv_ready.html";
+
+  });
+
+});
+</script>
+
+
+</body>   
+</html>

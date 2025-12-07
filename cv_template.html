@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <title>CV Template</title>
+</head>
+
+<body>
+
+    <div class="container-fluid p-0 m-0">
+        <div class="row g-0" style="min-height: 29.7cm;">
+            <div class="col-4"  style="background: #E9E9E9;">
+                <div class="text-center text-white" id="fullName"
+                     style="height: 141px; background-color: #505476; border-bottom-right-radius: 53px; border-bottom-left-radius: 53px; font-size:39px;">
+                            Тест Тест
+                </div>
+
+
+                <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="avatar" 
+                     style=" position: absolute;
+                             top: 83px;
+                             left: 64px;
+                             width: 140px;
+                             height: 137px;
+                             border-radius: 90px;">
+
+                    <div class="ps-5" style="padding-top: 128px; font-size: 20px; font:Source Sans Pro; color: #978F8F; ">
+                        Лична информация
+                    </div>
+
+                    <div class="ps-5"  style="font-size: 14px; font:Source Sans Pro; "> 
+
+                    <section>
+                        <i class="bi bi-house-fill"  style=" position: absolute; color: #505476 ;"></i>
+                        <p style="padding-left:1rem; margin-bottom: 4px;">Адрес</p>
+                        <p id="address" style="padding-left:1rem; ">Ул. "Слави Трифонов" № 7/8</p>
+                    </section>
+
+                    <section>
+                        <i class="bi bi-telephone-fill"  style=" position: absolute; color: #505476 ;"></i>
+                        <p style="padding-left:1rem;margin-bottom: 4px;">Телефон</p>
+                        <p id="phone" style="padding-left:1rem;">0878787878</p>
+                    </section>
+
+                    <section>
+                        <i class="bi bi-envelope-fill"  style=" position: absolute; color: #505476 ;"></i>
+                        <p style="padding-left:1rem;margin-bottom: 4px;">Email</p>
+                        <p id="email" style="padding-left:1rem;">ti.si.vsichko.tova@mail.com</p>
+                    </section>
+
+                    </div>
+
+                     <div class="ps-5" style="font-size: 20px; font:Source Sans Pro; color: #978F8F; ">
+                      Интереси
+                    </div>
+
+                    <ul id="interesi" style="padding-left: 5rem;">
+                      <li>Тиии сиии</li>
+                      <li>Всичко</li>
+                      <li>Товааа</li>
+                    </ul>
+
+            </div>  
+            
+            <div class="col-8 border">
+            
+                <section style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;">
+                    <p id="reziumeDescription">
+                        Жив съм докато знам къде си ти, докато имам на света. Една отключена врата... Целувка и две сълзи,които очакват мен. И казвам жив съм,защото знам къде си ти! След всички зими и лета,след всички нощи и слънца. Сред малките неща,на този голям живот! Припев: Ти си всичко това,което ме държи! На този голям живот,над бурните вълни! Ти си всичко това,което ме държи в този голям живот...Наричам те любов! Наричам те любов! Жив съм докато имам свобода, докато в твоята ръка. Намирам тази топлина, с която не ме е страх да мина през студ и мрак! Припев: Ти си всичко това,което ме държи! На този голям живот,над бурните вълни! Ти си всичко това,което ме държи в този голям живот...Наричам те любов! Наричам те любов! /х2
+                    </p> 
+                    <hr >
+                </section>  
+
+                <section >
+
+                    <div class="ps-4 mb-2" style=" font-size: 20px; font:Source Sans Pro; color: #978F8F; ">
+                        Трудов стаж
+                    </div>
+
+                     <p style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro; position:absolute;" >
+                        <b id="dlujnost" style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;"> 
+                            Компания 1
+                        </b>
+                       <p id="fromDate" style="text-align: right; margin-right: 1rem;"> 0000 - 0000 </p>
+                    </p> 
+                    
+                    <p style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro; position:absolute;">
+                        <b style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;"> 
+                            Компания 2
+                        </b>
+                         <p style="text-align: right; margin-right: 1rem;"> 0000 - 0000</p>
+                    </p> 
+
+                    <hr style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;">
+                </section>
+                
+                <section >
+
+                    <div class="ps-4 mb-2" style=" font-size: 20px; font:Source Sans Pro; color: #978F8F; ">
+                        Образование
+                    </div>
+
+                     <p style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro; position:absolute;" >
+                        <b style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;" id="instituciq"> 
+                            Училище
+                        </b>
+                       <p style="text-align: right; margin-right: 1rem;">  сеп 2014 - май 2026</p>
+                    </p> 
+                    
+                    <p style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro; position:absolute;">
+                        <b style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;"> 
+                            Университет 
+                        </b>
+                         <p style="text-align: right; margin-right: 1rem;">  сеп 2026 - май 2030</p>
+                    </p> 
+
+                    <hr style="margin-left: 1rem; margin-right: 1rem;font-size: 14px; font:Source Sans Pro;">
+                </section>
+
+                <section>
+                    <div class="ps-4 mb-2" style=" font-size: 20px; font:Source Sans Pro; color: #978F8F; ">
+                       Умения
+                    </div>
+
+                    <ul style="padding-left: 5rem;" >
+                      <li id="umeniq1">Пеене 1 
+                        <i class="bi bi-star-fill" style="color:#505476; padding-left: 5rem;" >
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        </i>
+                      </li>
+
+                      <li id="umeniq2">Пеене 2
+                        <i class="bi bi-star-fill" style="color:#505476; padding-left: 5rem;" >
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        </i>
+                      </li>
+
+                     <li id="umeniq3">Пеене 3
+                        <i class="bi bi-star-fill" style="color:#505476; padding-left: 5rem;" >
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                        </i>
+                      </li>
+
+                      <li id="umeniq4">Пеене 4
+                        <i class="bi bi-star-fill" style="color:#505476; padding-left: 5rem;" >
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        </i>
+                      </li>
+
+                      <li id="umeniq5">Пеене 5
+                        <i class="bi bi-star-fill" style="color:#505476; padding-left: 5rem;" >
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        </i>
+                      </li>
+                    </ul>
+
+                </section>
+            
+            </div> 
+
+        </div>
+
+    </div>
+    <script>
+$(function () {
+
+  const data = JSON.parse(localStorage.getItem("cvData"));
+
+  if (!data) {
+    alert("Няма запазени данни!");
+    return;
+  }
+
+  // 1. Попълване на елементи, които имат същия ID като в първата страница
+  Object.keys(data).forEach(key => {
+    if ($("#" + key).length) {
+      $("#" + key).text(data[key]);
+    }
+  });
+
+  // 2. Име (в горната част на CV-то)
+  if (data.name) {
+    $(".text-center.text-white").text(data.name);
+  }
+
+  // 3. Трудов стаж (пример за 1 позиция)
+  if (data.dlujnost1) {
+    $("#dlujnost").text(data.dlujnost1);
+  }
+
+  if (data.fromDate && data.toDate) {
+    $("#fromDate").text(data.fromDate + " - " + data.toDate);
+  }
+
+  // 4. Образование
+  if (data.instituciq) {
+    $(".education-place").text(data.instituciq);
+  }
+
+  // 5. Интереси
+  if (data.interesi) {
+    $("#interesi").html(`<li>${data.interesi}</li>`);
+  }
+
+});
+</script>
+
+
+</body>
+
+</html>
