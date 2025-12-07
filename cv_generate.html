@@ -435,7 +435,6 @@ $(function () {
 
     let cvData = {};
 
-    // Вземаме всички input / select / textarea с ID
     $("input[id], select[id], textarea[id]").each(function () {
       const id = $(this).attr("id");
       const value = $(this).val();
@@ -443,11 +442,10 @@ $(function () {
       cvData[id] = value;
     });
 
-    // Запис в localStorage
     localStorage.setItem("cvData", JSON.stringify(cvData));
 
-    // Прехвърляне към новата страница
     window.location.href = "cv_ready.html";
+    window.location.href = "cv_template.html";
 
   });
 
